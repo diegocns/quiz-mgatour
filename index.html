@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planeje sua viagem | MGA Tour</title>
+<meta name="description" content="Responda o quiz de 2 minutos e fale com um consultor da MGA Tour, agência de viagens em Brasília.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e1630">
+<link rel="icon" href="assets/logo-cor.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hdr"><div class="wrap"><img src="assets/logo-branco.png" alt="MGA Tour" width="118"><button class="btn btn--sm" data-quiz="">Planejar viagem</button></div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">Agência de viagens · Brasília</p>
+  <h1>O mundo ao seu alcance, <em>sem improviso.</em></h1>
+  <p class="lead">Conte como é a sua viagem e receba o atendimento de um consultor dedicado, com plantão 24 horas do embarque ao retorno.</p>
+  <button class="btn btn--lg" data-quiz="">Começar meu check-in ✈</button>
+  <p class="micro">Quiz de 2 minutos · sem compromisso</p>
+</div></section>
+
+<section class="sec sec--light"><div class="wrap">
+  <p class="eyebrow">Para quem é</p><h2>Escolha por onde embarcar</h2>
+  <div class="cards">
+    <button class="card" data-quiz="lazer"><img src="assets/maldivas.jpg" alt="" loading="lazy"><span><b>Viagem pessoal e private</b>Passagens, pacotes, resorts, cruzeiros e roteiros sob medida.</span></button>
+    <button class="card" data-quiz="empresa"><img src="assets/executivo.jpg" alt="" loading="lazy"><span><b>Empresas</b>Gestão das viagens corporativas, da cotação ao retorno.</span></button>
+    <button class="card" data-quiz="governo"><img src="assets/londres.jpg" alt="" loading="lazy"><span><b>Governo e diplomacia</b>Delegações e emissões com sigilo e protocolo.</span></button>
+    <button class="card" data-quiz="grupo"><img src="assets/dubai.jpg" alt="" loading="lazy"><span><b>Eventos e esportes</b>Congressos, incentivos e logística de equipes.</span></button>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <p class="eyebrow">Sua rota</p><h2>Como trabalhamos</h2>
+  <ol class="route">
+    <li><b>Diagnóstico</b>Entendemos a necessidade e o perfil de quem viaja.</li>
+    <li><b>Proposta</b>Opções comparadas, com a nossa recomendação.</li>
+    <li><b>Execução</b>Emissão, reservas, documentação e confirmação.</li>
+    <li><b>Acompanhamento</b>Plantão durante toda a viagem, até a volta.</li>
+  </ol>
+</div></section>
+
+<section class="sec sec--light"><div class="wrap split">
+  <img src="assets/executiva-cabine.jpg" alt="Cabine de classe executiva" loading="lazy">
+  <div><p class="eyebrow">Compromissos</p><h2>Cada detalhe conta</h2>
+  <ul class="checks">
+    <li><b>Melhor tarifa, com critério.</b> Comparamos rotas, classes, conexões e programas de fidelidade.</li>
+    <li><b>Transparência.</b> Valores e regras de alteração e cancelamento antes da emissão.</li>
+    <li><b>Responsabilidade.</b> Agimos antes que o problema chegue até você.</li>
+    <li><b>Confidencialidade.</b> Dados tratados com sigilo e conforme a LGPD.</li>
+  </ul></div>
+</div></section>
+
+<section class="sec"><div class="wrap narrow">
+  <p class="eyebrow">Dúvidas</p><h2>Perguntas frequentes</h2>
+  <details><summary>O quiz gera algum compromisso?</summary><p>Não. Ele só ajuda o consultor a entender o que você precisa.</p></details>
+  <details><summary>A MGA atende fora do horário comercial?</summary><p>Há plantão 24 horas, todos os dias, para emergências, alterações e cancelamentos de voo durante a viagem.</p></details>
+  <details><summary>Emitem passagens de qualquer companhia?</summary><p>Sim. Comparamos companhias nacionais e internacionais antes de recomendar.</p></details>
+  <details><summary>Trabalham com aviação executiva?</summary><p>Sim. Para clientes private e corporativos, além de classe executiva e primeira classe.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2>Seu próximo embarque começa aqui.</h2>
+  <button class="btn btn--lg" data-quiz="">Responder o quiz ✈</button>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <img src="assets/logo-branco.png" alt="MGA Tour" width="110">
+  <p>Uma empresa do Grupo MGA · CNPJ 40.569.625/0001-93<br>Rua 4A, Chácara 01A, Lote 5, St. Hab. Vicente Pires, Brasília - DF<br>(61) 3263-2401 · WhatsApp (61) 98150-6550</p>
+  <p><a id="priv" target="_blank" rel="noopener">Política de privacidade</a> · <a href="https://www.instagram.com/mgatourbrazil/" target="_blank" rel="noopener">Instagram</a></p>
+</div></footer>
+<a id="wa-float" class="float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">WhatsApp</a>
+
+<dialog id="quiz" aria-label="Quiz MGA Tour">
+  <div class="quiz__top"><img src="assets/logo-cor.png" alt="MGA Tour" width="92"><button id="close" type="button" aria-label="Fechar">✕</button></div>
+  <div class="track" aria-hidden="true"><i id="bar"></i><span id="plane">✈</span></div>
+  <div id="quiz-body"></div>
+</dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
