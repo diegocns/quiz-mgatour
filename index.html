@@ -9,42 +9,57 @@
 <meta name="theme-color" content="#0e1630">
 <link rel="icon" href="assets/logo-cor.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="hdr"><div class="wrap"><img src="assets/logo-branco.png" alt="MGA Tour" width="118"><button class="btn btn--sm" data-quiz="">Planejar viagem</button></div></header>
 <main>
-<section class="hero"><div class="wrap">
-  <p class="eyebrow">Agência de viagens · Brasília</p>
-  <h1>O mundo ao seu alcance, <em>sem improviso.</em></h1>
-  <p class="lead">Conte como é a sua viagem e receba o atendimento de um consultor dedicado, com plantão 24 horas do embarque ao retorno.</p>
-  <button class="btn btn--lg" data-quiz="">Começar meu check-in ✈</button>
-  <p class="micro">Quiz de 2 minutos · sem compromisso</p>
+<section class="hero">
+  <div class="map hero__map" data-map="LIS,NYC,DXB" data-parallax="0.08" aria-hidden="true"></div>
+  <span class="cloud c1" data-parallax="-0.12" aria-hidden="true"></span><span class="cloud c2" data-parallax="0.18" aria-hidden="true"></span>
+  <div class="wrap hero__grid"><div>
+    <p class="eyebrow live"><i></i>Check-in aberto</p>
+    <h1>O mundo ao seu alcance, <em>sem improviso.</em></h1>
+    <p class="lead">Conte como é a sua viagem e receba o atendimento de um consultor dedicado, com plantão 24 horas do embarque ao retorno.</p>
+    <button class="btn btn--lg" data-quiz="">Começar meu check-in ✈</button>
+    <p class="micro">Quiz de 2 minutos · sem compromisso</p>
+  </div>
+  <div class="hero__pass" data-tilt><div class="bp">
+    <div class="bp__main"><div class="bp__head"><b>MGA TOUR</b><span class="chk"><i></i>Check-in aberto</span></div>
+      <div class="bp__route"><div><small>De</small><strong data-from>BSB</strong><em data-from-city>Brasília</em></div><div class="bp__line" aria-hidden="true"><span class="flyer"><svg viewBox="-14 -9 30 18"><path d="M-12,-8 L15,0 L-12,8 L-6,0 Z"/></svg></span></div><div><small>Para</small><strong>MIA</strong><em>Miami</em></div></div>
+      <div class="bp__grid"><div><small>Plantão</small><strong>24h</strong></div><div><small>Portão</small><strong>01</strong></div><div><small>Assento</small><strong>1A</strong></div><div><small>Embarque</small><strong>Agora</strong></div></div></div>
+    <div class="bp__stub" aria-hidden="true"><div class="bp__code"></div><small>BOARDING PASS</small></div>
+  </div></div></div>
+</section>
+
+<section class="sec"><div class="wrap reveal">
+  <p class="eyebrow">Situações reais</p><h2>Quando a viagem aperta, tem alguém do outro lado</h2>
+  <div class="sit"><div class="sit__tabs" role="tablist">
+    <button class="sit__tab" role="tab"><i>🛫</i><b>Voo cancelado</b></button>
+    <button class="sit__tab" role="tab"><i>💼</i><b>Mudança de agenda</b></button>
+    <button class="sit__tab" role="tab"><i>👨‍👩‍👧</i><b>Férias em família</b></button>
+    <button class="sit__tab" role="tab"><i>⚽</i><b>Delegação</b></button>
+  </div><div class="sit__panel" id="panel" aria-live="polite"></div></div>
 </div></section>
 
 <section class="sec sec--light"><div class="wrap">
-  <p class="eyebrow">Para quem é</p><h2>Escolha por onde embarcar</h2>
-  <div class="cards">
-    <button class="card" data-quiz="lazer"><img src="assets/maldivas.jpg" alt="" loading="lazy"><span><b>Viagem pessoal e private</b>Passagens, pacotes, resorts, cruzeiros e roteiros sob medida.</span></button>
-    <button class="card" data-quiz="empresa"><img src="assets/executivo.jpg" alt="" loading="lazy"><span><b>Empresas</b>Gestão das viagens corporativas, da cotação ao retorno.</span></button>
-    <button class="card" data-quiz="governo"><img src="assets/londres.jpg" alt="" loading="lazy"><span><b>Governo e diplomacia</b>Delegações e emissões com sigilo e protocolo.</span></button>
-    <button class="card" data-quiz="grupo"><img src="assets/dubai.jpg" alt="" loading="lazy"><span><b>Eventos e esportes</b>Congressos, incentivos e logística de equipes.</span></button>
-  </div>
+  <div class="reveal"><p class="eyebrow">Seu bilhete de embarque</p><h2>Escolha por onde embarcar</h2></div>
+  <div class="tickets reveal">
+    <button class="ticket" data-quiz="lazer"><img src="assets/maldivas.jpg" alt="" loading="lazy"><span class="ticket__main"><b>Viagem pessoal e private</b>Passagens, pacotes, resorts, cruzeiros e roteiros sob medida.</span><span class="ticket__stub"><i class="bp__code"></i><small>PRV →</small></span></button>
+    <button class="ticket" data-quiz="empresa"><img src="assets/executivo.jpg" alt="" loading="lazy"><span class="ticket__main"><b>Empresas</b>Gestão das viagens corporativas, da cotação ao retorno.</span><span class="ticket__stub"><i class="bp__code"></i><small>CORP →</small></span></button>
+    <button class="ticket" data-quiz="governo"><img src="assets/londres.jpg" alt="" loading="lazy"><span class="ticket__main"><b>Governo e diplomacia</b>Delegações e emissões com sigilo e protocolo.</span><span class="ticket__stub"><i class="bp__code"></i><small>GOV →</small></span></button>
+    <button class="ticket" data-quiz="grupo"><img src="assets/dubai.jpg" alt="" loading="lazy"><span class="ticket__main"><b>Eventos e esportes</b>Congressos, incentivos e logística de equipes.</span><span class="ticket__stub"><i class="bp__code"></i><small>GRP →</small></span></button>
+    </div>
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <p class="eyebrow">Sua rota</p><h2>Como trabalhamos</h2>
-  <ol class="route">
-    <li><b>Diagnóstico</b>Entendemos a necessidade e o perfil de quem viaja.</li>
-    <li><b>Proposta</b>Opções comparadas, com a nossa recomendação.</li>
-    <li><b>Execução</b>Emissão, reservas, documentação e confirmação.</li>
-    <li><b>Acompanhamento</b>Plantão durante toda a viagem, até a volta.</li>
-  </ol>
+  <p class="eyebrow">Sua rota de voo</p><h2>Como trabalhamos</h2>
+  <div class="route" id="route"><div class="route__track" aria-hidden="true"><i class="route__fill"></i><span class="route__plane"><svg viewBox="-14 -9 30 18"><path d="M-12,-8 L15,0 L-12,8 L-6,0 Z"/></svg></span></div><ol class="stops"><li class="stop"><span class="stop__dot">🎫</span><div class="stop__card"><small>Check-in</small><h3>Diagnóstico</h3><p>Entendemos a necessidade e o perfil de quem viaja.</p></div></li><li class="stop"><span class="stop__dot">🛫</span><div class="stop__card"><small>Decolagem</small><h3>Proposta</h3><p>Opções comparadas, com a nossa recomendação.</p></div></li><li class="stop"><span class="stop__dot">☁️</span><div class="stop__card"><small>Em rota</small><h3>Execução</h3><p>Emissão, reservas, documentação e confirmação.</p></div></li><li class="stop"><span class="stop__dot">🛬</span><div class="stop__card"><small>Chegada</small><h3>Acompanhamento</h3><p>Plantão durante toda a viagem, até a volta.</p></div></li></ol></div>
 </div></section>
 
 <section class="sec sec--light"><div class="wrap split">
-  <img src="assets/executiva-cabine.jpg" alt="Cabine de classe executiva" loading="lazy">
+  <div class="about__pic reveal"><img src="assets/executiva-cabine.jpg" alt="Cabine de classe executiva" loading="lazy"><svg id="compass" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="36" stroke-dasharray="2 5"/><path d="M50,10 L58,50 L50,90 L42,50Z"/><path class="n" d="M50,10 L58,50 L42,50Z"/></svg></div>
   <div><p class="eyebrow">Compromissos</p><h2>Cada detalhe conta</h2>
   <ul class="checks">
     <li><b>Melhor tarifa, com critério.</b> Comparamos rotas, classes, conexões e programas de fidelidade.</li>
@@ -62,7 +77,7 @@
   <details><summary>Trabalham com aviação executiva?</summary><p>Sim. Para clientes private e corporativos, além de classe executiva e primeira classe.</p></details>
 </div></section>
 
-<section class="final"><div class="wrap">
+<section class="final"><div class="map" data-map="CDG,NYC" aria-hidden="true"></div><div class="wrap reveal">
   <h2>Seu próximo embarque começa aqui.</h2>
   <button class="btn btn--lg" data-quiz="">Responder o quiz ✈</button>
 </div></section>
@@ -75,11 +90,15 @@
 <a id="wa-float" class="float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">WhatsApp</a>
 
 <dialog id="quiz" aria-label="Quiz MGA Tour">
-  <div class="quiz__top"><img src="assets/logo-cor.png" alt="MGA Tour" width="92"><button id="close" type="button" aria-label="Fechar">✕</button></div>
-  <div class="track" aria-hidden="true"><i id="bar"></i><span id="plane">✈</span></div>
+  <div class="map quiz__bg" data-map="LIS,NYC" aria-hidden="true"></div>
+  <div class="quiz__top"><button id="close" type="button" aria-label="Fechar">✕</button>
+    <div class="arc" aria-hidden="true"><svg viewBox="0 0 320 78"><path class="qr-base" d="M16,64 Q160,-22 304,64"/><path class="qr-done" id="arc" d="M16,64 Q160,-22 304,64"/><circle cx="16" cy="64" r="5"/><circle class="end" cx="304" cy="64" r="5"/><g id="plane"><path d="M-12,-8 L15,0 L-12,8 L-6,0 Z"/></g></svg><span class="from" data-from>BSB</span><span class="to" id="to">???</span></div>
+    <p class="count" id="count" role="status"></p></div>
   <div id="quiz-body"></div>
 </dialog>
 <script src="config.js"></script>
+<script src="geo.js"></script>
+<script src="fx.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
